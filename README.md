@@ -15,6 +15,7 @@ Just a place where i keep track of my Leetcode solutions and learn something new
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/rasshhii/Leetcode-Journey/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/rasshhii/Leetcode-Journey/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/rasshhii/Leetcode-Journey/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3360-stone-removal-game](https://github.com/rasshhii/Leetcode-Journey/tree/master/3360-stone-removal-game) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/rasshhii/Leetcode-Journey/tree/master/3876-construct-uniform-parity-array-ii) |
 ## String
 |  |
@@ -81,6 +82,7 @@ Just a place where i keep track of my Leetcode solutions and learn something new
 | [1260-shift-2d-grid](https://github.com/rasshhii/Leetcode-Journey/tree/master/1260-shift-2d-grid) |
 | [1929-concatenation-of-array](https://github.com/rasshhii/Leetcode-Journey/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rasshhii/Leetcode-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3360-stone-removal-game](https://github.com/rasshhii/Leetcode-Journey/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
 |  |
 | ------- |
